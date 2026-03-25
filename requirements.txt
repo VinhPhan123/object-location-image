@@ -1,0 +1,15 @@
+﻿# core
+numpy==1.23.5
+opencv-python==4.8.1.78
+Pillow==9.5.0
+
+# GUI
+tk  # dùng Tkinter tích hợp Python
+
+# PyTorch (chọn bản phù hợp OS/GPU, ví dụ CPU)
+torch==2.0.1
+
+# LightGlue
+# Sau khi tạo venv: 
+#   git clone https://github.com/cvg/LightGlue.git
+#   (venv) -> cd LightGlue -> pip install -e .
